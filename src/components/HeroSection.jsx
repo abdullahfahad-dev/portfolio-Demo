@@ -20,7 +20,7 @@ export default function HeroSection() {
   const socialLinks = [
     {
       name: "GitHub",
-      href: "https://github.com/ab14702580",
+      href: "https://github.com/abdullahfahad-dev",
       icon: <FaGithub className="w-5 h-5 text-slate-700 dark:text-slate-300" />,
     },
     {
